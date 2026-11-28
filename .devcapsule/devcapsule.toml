@@ -1,0 +1,24 @@
+devcapsule-schema-version = 2
+
+[project]
+name = "anaraceanu"
+slug = "anaraceanu"
+creator = "https://github.com/ccozianu"
+mount = "/workspace/anaraceanu"
+
+[capabilities]
+required = ["antigravity-agent", "browser-automation", "claude-code-agent", "codex-agent", "node"]
+
+[capabilities.reasons]
+browser-automation = "browser checks in site/checks/ validate layout, fonts, and chapter page-turning"
+
+[host.browser.host-open.recommended]
+value = true
+justification = "open the local preview server and links from the capsule in the host browser"
+
+# The project's workflow choice.
+
+[workflow]
+definition = "devcapsule"
+version = "0.3.0"
+mode = "single-stream"
